@@ -168,7 +168,7 @@ export default function App() {
 
     const id = setInterval(() => {
       setIndiceCarrusel((prev) => (prev + 1) % FOTOS.length);
-    }, 10000);
+    }, 3000);
 
     return () => clearInterval(id);
   }, [abierto, fotoActiva, indiceCarrusel]);
