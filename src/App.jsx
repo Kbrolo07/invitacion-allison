@@ -40,7 +40,7 @@ function crearLoopPicnic(audioCtxRef, gainRef, timerRef) {
   const AudioCtx = window.AudioContext || window.webkitAudioContext;
   const ctx = new AudioCtx();
   const masterGain = ctx.createGain();
-  masterGain.gain.value = 0.03;
+  masterGain.gain.value = 0.25;
   masterGain.connect(ctx.destination);
 
   audioCtxRef.current = ctx;
@@ -118,7 +118,7 @@ export default function App() {
   const iniciarMusica = async () => {
     if (audioMp3Ref.current) {
       try {
-        audioMp3Ref.current.volume = 0.3;
+        audioMp3Ref.current.volume = 0.85;
         await audioMp3Ref.current.play();
         setUsarMp3(true);
         setMusicaActiva(true);

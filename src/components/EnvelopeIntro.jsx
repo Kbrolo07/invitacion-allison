@@ -17,7 +17,7 @@ function reproducirSonidoApertura() {
 
       const inicio = ctx.currentTime + i * 0.09;
       gain.gain.setValueAtTime(0.0001, inicio);
-      gain.gain.exponentialRampToValueAtTime(0.06, inicio + 0.03);
+      gain.gain.exponentialRampToValueAtTime(0.22, inicio + 0.03);
       gain.gain.exponentialRampToValueAtTime(0.0001, inicio + 0.75);
 
       osc.connect(gain);
@@ -97,7 +97,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
     if (sonidoActivo) {
       reproducirSonidoApertura();
       if (audioRef.current) {
-        audioRef.current.volume = 0.35;
+        audioRef.current.volume = 0.85;
         audioRef.current.play().catch(() => {});
       }
     }
