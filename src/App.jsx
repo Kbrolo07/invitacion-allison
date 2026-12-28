@@ -309,7 +309,7 @@ export default function App() {
             >
               <div style={{ display: 'flex', justifyContent: 'center' }}>
                 <img
-                  src="/fotos/1.jpeg"
+                  src="/fotos/9.jpeg"
                   alt="Allison Carolina Brolo García"
                   onClick={() => setFotoActiva(FOTOS[0])}
                   style={{
