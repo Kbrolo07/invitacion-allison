@@ -159,12 +159,32 @@ export default function App() {
   const siguienteFoto = () =>
     setIndiceCarrusel((prev) => (prev + 1) % FOTOS.length);
 
-  const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
     e.preventDefault();
-    setEstadoEnvio(
-      'Vista previa guardada localmente. En el siguiente paso conectamos este envío a Google Sheets.'
-    );
+    setEstadoEnvio('Enviando confirmación...');
+
+    try {
+      const res = await fetch('/api/rsvp', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          nombre: form.nombre,
+          asistencia: form.asistencia,
+          cantidad: form.cantidad,
+          acompanantes: form.acompanantes,
+          invitadoUrl: invitado || '',
+        }),
+      });
+
+      if (!res.ok) throw new Error('Error al guardar');
+
+      setEstadoEnvio('¡Confirmación registrada! Gracias por acompañarnos.');
+      setForm({ nombre: '', asistencia: 'Sí', cantidad: 1, acompanantes: '' });
+    } catch {
+      setEstadoEnvio('No se pudo enviar en este momento. Intenta de nuevo.');
+    }
   };
+
 
   return (
     <div
