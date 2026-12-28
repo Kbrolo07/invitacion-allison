@@ -163,6 +163,16 @@ export default function App() {
     };
   }, []);
 
+    useEffect(() => {
+    if (!abierto || fotoActiva || FOTOS.length <= 1) return;
+
+    const id = setInterval(() => {
+      setIndiceCarrusel((prev) => (prev + 1) % FOTOS.length);
+    }, 20000);
+
+    return () => clearInterval(id);
+  }, [abierto, fotoActiva, indiceCarrusel]);
+
   const fotoActual = FOTOS[indiceCarrusel % FOTOS.length];
   const anteriorFoto = () =>
     setIndiceCarrusel((prev) => (prev - 1 + FOTOS.length) % FOTOS.length);
@@ -353,6 +363,10 @@ export default function App() {
                 <div style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
                   <Shirt color="#5E7356" size={20} style={{ marginTop: '2px', flexShrink: 0 }} />
                   <div><strong>Vestuario:</strong> como te sientas cómodo</div>
+                </div>
+                 <div style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
+                  <Sparkles color="#9C2756" size={20} style={{ marginTop: '2px', flexShrink: 0 }} />
+                  <div><strong>Nota:</strong> A los mayores de edad favor presentar DPI.</div>
                 </div>
                 <div
                   style={{
@@ -702,7 +716,7 @@ export default function App() {
 
               <textarea
                 rows="2"
-                placeholder="Nombres de acompañantes (opcional, útil para el club)"
+                placeholder="Nombres COMPLETOS de acompañantes (Obligatorio)"
                 value={form.acompanantes}
                 onChange={(e) => setForm({ ...form, acompanantes: e.target.value })}
                 style={{ padding: '12px 14px', borderRadius: '12px', border: '1px solid #D9B7C5' }}
