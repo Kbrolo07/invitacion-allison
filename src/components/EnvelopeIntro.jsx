@@ -130,7 +130,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
         justifyContent: 'center',
         padding: 'clamp(16px, 4vw, 40px)',
         background:
-          'radial-gradient(circle at 50% 35%, #F7F5EE 0%, #E7EFE4 58%, #D4E0D0 100%)',
+          'radial-gradient(circle at 50% 35%, #FFF5F8 0%, #FADAE5 58%, #F2C4D4 100%)',
         fontFamily: "'Montserrat', sans-serif",
         userSelect: 'none',
       }}
@@ -151,9 +151,9 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
           gap: '6px',
           padding: '8px 12px',
           borderRadius: '999px',
-          border: '1px solid rgba(78, 99, 71, 0.25)',
-          backgroundColor: 'rgba(250, 248, 245, 0.85)',
-          color: '#4E6347',
+          border: '1px solid rgba(156, 39, 86, 0.28)',
+          backgroundColor: 'rgba(255, 244, 248, 0.9)',
+          color: '#9C2756',
           fontSize: '12px',
           fontWeight: 600,
           cursor: 'pointer',
@@ -194,7 +194,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             width: `${p.size}px`,
             height: `${p.size * 1.35}px`,
             borderRadius: '100% 0 100% 0',
-            backgroundColor: idx % 2 === 0 ? '#9BB293' : '#F2D7BD',
+            backgroundColor: idx % 2 === 0 ? '#E89AB4' : '#F8D4DF',
             pointerEvents: 'none',
             zIndex: 12,
           }}
@@ -207,7 +207,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             fontSize: 'clamp(11px, 1.5vw, 13px)',
             letterSpacing: '0.28em',
             textTransform: 'uppercase',
-            color: '#5E7356',
+            color: '#9C2756',
             fontWeight: 600,
           }}
         >
@@ -219,11 +219,11 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             style={{
               marginTop: '8px',
               fontSize: 'clamp(14px, 2vw, 17px)',
-              color: '#3F4A3C',
+              color: '#5A3F4B',
               fontWeight: 500,
             }}
           >
-            Para: <strong style={{ color: '#4E6347' }}>{invitado}</strong>
+            Para: <strong style={{ color: '#9C2756' }}>{invitado}</strong>
           </div>
         )}
       </div>
@@ -252,10 +252,10 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             width: '100%',
             height: '100%',
             borderRadius: '18px',
-            boxShadow: '0 26px 54px rgba(45, 62, 41, 0.26)',
+            boxShadow: '0 26px 54px rgba(120, 32, 68, 0.22)',
           }}
         >
-          <rect x="0" y="0" width="400" height="265" rx="18" fill="#B2C3AC" />
+          <rect x="0" y="0" width="400" height="265" rx="18" fill="#E6A6BD" />
         </svg>
 
         <motion.div
@@ -271,7 +271,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             backgroundColor: '#FAF8F5',
             borderRadius: '12px',
             boxShadow: '0 10px 24px rgba(0,0,0,0.14)',
-            border: '1px solid #E3EAE0',
+            border: '1px solid #F3C8D7',
             display: 'flex',
             flexDirection: 'column',
             alignItems: 'center',
@@ -285,7 +285,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             style={{
               fontSize: 'clamp(10px, 1.4vw, 13px)',
               letterSpacing: '0.22em',
-              color: '#6B7E64',
+              color: '#A85576',
               textTransform: 'uppercase',
             }}
           >
@@ -295,14 +295,14 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             style={{
               fontFamily: "'Dancing Script', cursive",
               fontSize: 'clamp(32px, 6.2vw, 58px)',
-              color: '#4E6347',
+              color: '#9C2756',
               lineHeight: 1.1,
               marginTop: '4px',
             }}
           >
             Allison Carolina
           </span>
-          <span style={{ fontSize: 'clamp(11px, 1.6vw, 15px)', color: '#5E7356', marginTop: '4px' }}>
+          <span style={{ fontSize: 'clamp(11px, 1.6vw, 15px)', color: '#7A3B56', marginTop: '4px' }}>
             10 • Enero • 2027 • Club La Montaña
           </span>
         </motion.div>
@@ -319,10 +319,10 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             borderRadius: '18px',
           }}
         >
-          <polygon points="0,0 200,145 0,265" fill="#CBD7C6" />
-          <polygon points="400,0 200,145 400,265" fill="#C0CEBA" />
-          <polygon points="0,265 200,128 400,265" fill="#DCE5D8" />
-          <polyline points="0,0 200,145 400,0" fill="none" stroke="#A7B9A0" strokeWidth="1.5" />
+          <polygon points="0,0 200,145 0,265" fill="#F2C2D2" />
+          <polygon points="400,0 200,145 400,265" fill="#EAB2C6" />
+          <polygon points="0,265 200,128 400,265" fill="#FAD8E4" />
+          <polyline points="0,0 200,145 400,0" fill="none" stroke="#D188A3" strokeWidth="1.5" />
         </svg>
 
         <motion.svg
@@ -342,7 +342,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             pointerEvents: 'none',
           }}
         >
-          <polygon points="0,0 400,0 200,142" fill="#E4ECE0" stroke="#A7B9A0" strokeWidth="1.5" />
+          <polygon points="0,0 400,0 200,142" fill="#FDE4EC" stroke="#D188A3" strokeWidth="1.5" />
         </motion.svg>
 
         <motion.div
@@ -365,9 +365,9 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
             width: 'clamp(48px, 11vw, 62px)',
             height: 'clamp(48px, 11vw, 62px)',
             borderRadius: '999px',
-            backgroundColor: '#4E6347',
+            backgroundColor: '#9C2756',
             color: '#FFFFFF',
-            border: '3px solid #FAF8F5',
+            border: '3px solid #FFF5F8',
             boxShadow: '0 8px 18px rgba(0,0,0,0.22)',
             display: 'flex',
             alignItems: 'center',
@@ -389,7 +389,7 @@ export default function EnvelopeIntro({ invitado, onOpen }) {
           zIndex: 25,
           marginTop: '26px',
           fontSize: 'clamp(13px, 2vw, 15px)',
-          color: '#4E6347',
+          color: '#9C2756',
           fontWeight: 600,
           textAlign: 'center',
         }}
