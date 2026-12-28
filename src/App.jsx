@@ -24,6 +24,16 @@ const FOTOS = [
   { src: '/fotos/2.jpeg', caption: 'Recuerdos especiales' },
   { src: '/fotos/3.jpeg', caption: 'Camino a los XV' },
   { src: '/fotos/4.jpeg', caption: 'Celebrando la vida' },
+  { src: '/fotos/5.jpeg', caption: 'Tomando un cafecito, riquito riquito' },
+  { src: '/fotos/6.jpeg', caption: 'Recuerdo de viaje' },
+  { src: '/fotos/7.jpeg', caption: 'Tiempo con papi' },
+  { src: '/fotos/8.jpeg', caption: 'De viaje' },
+  { src: '/fotos/10.jpeg', caption: 'Primitas' },
+  { src: '/fotos/11.jpeg', caption: 'Con mami' },
+  { src: '/fotos/12.jpeg', caption: 'Playa' },
+  { src: '/fotos/13.jpeg', caption: 'Allison Bebe 1' },
+  { src: '/fotos/14.jpeg', caption: 'Allison Bebe 2' },
+  { src: '/fotos/15.jpeg', caption: 'Allison Bebe 3' },
 ];
 
 function crearLoopPicnic(audioCtxRef, gainRef, timerRef) {
